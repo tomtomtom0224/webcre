@@ -21,21 +21,21 @@
 <div class="item">
       <dt>JPEG（.jpg）</dt>
       <dd class="hidden">
-          写真向き（約1,677万色・グラデーションが得意）。非可逆圧縮で保存のたびにわずかに画質が劣化し、透過・アニメーションは非対応。
+          写真向き・フルカラー・透過できない・保存で劣化（非可逆）
       </dd>
     </div>
 
     <div class="item">
       <dt>PNG（.png）</dt>
       <dd class="hidden">
-          ロゴ・イラスト・スクショ向き。可逆圧縮で画質が劣化せず、半透明（アルファチャンネル）の透過に対応。アニメーションは非対応。
+          透過できる・ロゴやUI向き・劣化しない（可逆）
       </dd>
     </div>
 
     <div class="item">
       <dt>GIF（.gif）</dt>
       <dd class="hidden">
-          最大256色までの単純なアイコンやパラパラ漫画のようなアニメーション向き。透過は「透明か不透明か」の2択のみ（半透明は不可）。
+          最大 256色・透過、簡単なアニメーション向き（写真には不向き）
       </dd>
     </div>
 
@@ -159,9 +159,31 @@
     </div>
 
     <div class="item">
-      <dt>UI（ユーザーインターフェース）</dt>
+      <dt>補色（反対色）</dt>
       <dd class="hidden">
-          画面のデザイン、ボタン配置、メニューなど、ユーザーとWebサイトの接点（見た目や操作画面）そのもの。
+          色相環で正反対に位置する色の組み合わせ。互いの色を引き立て、最もコントラストが強くなる。
+      </dd>
+    </div>
+
+    <div class="item">
+      <dt>目立たせたいとき</dt>
+      <dd class="hidden">
+          目を引く（アクセント）＝彩度を上げる ／ 文字を読みやすくする＝明度差をつける
+      </dd>
+    </div>
+
+    <div class="item">
+      <dt>70 : 25 : 5 の法則</dt>
+      <dd class="hidden">
+          暖色・高明度＝進出色（近く）／膨張色（大きく）<br>
+          寒色・低明度＝後退色（遠く）／収縮色（小さく）
+      </dd>
+    </div>
+
+    <div class="item">
+      <dt>トーンカーブ</dt>
+      <dd class="hidden">
+          上に凸＝明るく ／ 下に凸＝暗く ／ S字＝コントラスト強調
       </dd>
     </div>
 
@@ -169,6 +191,34 @@
       <dt>UX（ユーザーエクスペリエンス）</dt>
       <dd class="hidden">
           サイトを通じてユーザーが得られる「使いやすい」「見つけやすい」「心地よい」といった体験全体の質。
+      </dd>
+    </div>
+
+    <div class="item">
+      <dt>リキッドレイアウト</dt>
+      <dd class="hidden">
+          画面幅に合わせて % で伸び縮みする
+      </dd>
+    </div>
+
+    <div class="item">
+      <dt>フレキシブルレイアウト</dt>
+      <dd class="hidden">
+          文字サイズ（em/rem）や柔軟な単位・比率で可変にする
+      </dd>
+    </div>
+
+    <div class="item">
+      <dt>レスポンシブデザイン</dt>
+      <dd class="hidden">
+          @media（メディアクエリ）等でPC・スマホの表示を切り替える設計全体
+      </dd>
+    </div>
+
+    <div class="item">
+      <dt>canvas と svg</dt>
+      <dd class="hidden">
+          JavaScriptで図形を描く＝canvas ／ XMLタグでベクター図形＝svg
       </dd>
     </div>
 
@@ -345,6 +395,28 @@
           他人の写真・イラスト・フォントには著作権があり無断使用はNG。クリエイティブ・コモンズ（CC）は作者が提示する条件の範囲内で利用できる仕組み。
       </dd>
     </div>
+
+    <div class="item">
+      <dt>alt属性（代替テキスト）</dt>
+      <dd class="hidden">
+          画像が表示されないときや音声読み上げ用。装飾目的の画像は alt=""（空）にする
+      </dd>
+    </div>
+
+    <div class="item">
+      <dt>パンくずリスト</dt>
+      <dd class="hidden">
+          「ホーム ＞ カテゴリ ＞ 現在地」のように、サイト内の現在位置を示すナビ
+      </dd>
+    </div>
+
+    <div class="item">
+      <dt>色覚多様性への配慮</dt>
+      <dd class="hidden">
+          「赤と緑」など色だけで区別せず、形・アイコン・文字・下線も併用する
+      </dd>
+    </div>
+
   </div>
 </dl>
 <script>
